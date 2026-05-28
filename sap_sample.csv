@@ -1,0 +1,9 @@
+Plant Code,Fuel Type,Quantity,Unit,Date
+PLT-001,Diesel,500,gallons,2024-01-15
+PLT-001,Diesel,320,gallons,2024-02-10
+PLT-002,Petrol,180,liters,2024-01-20
+PLT-002,Natural Gas,95,cubic_meters,2024-02-05
+PLT-003,Diesel,750,gallons,2024-01-28
+PLT-003,LPG,200,liters,2024-03-01
+PLT-001,Diesel,9999999,gallons,2024-03-15
+PLT-004,Unknown Fuel,100,barrels,2024-02-20
